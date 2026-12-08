@@ -12,12 +12,14 @@ execute:
 Here, we provide example code and application of the Ecological Assessment of the Sustainable Impacts of Fisheries (EASI-Fish) ecological risk assessment approach developed by Griffiths et al. (2019) and detailed in Hill et al. (in prep). We apply EASI-Fish to two example species, Alopias vulpinus (ALV) and Carcharhinus longimanus (OCS) and two fisheries to show how this approach can be applied to multiple species and fisheries simultaneously.
 
 ```{r echo = F}
-# Load librares
+# Load libraries
 library(tidyverse)
 library(caret) # For Liu M estimator
 library(lattice) # For Liu M estimator
+library(gbm) # For Liu M estimator
 library(flextable) # for results table
 library(grid) # for results plot
+library(truncnorm) # for easi_param2 when dist = "truncnorm"
 
 # This script contains a range of functions used below
 # source('C:/Users/nickh/OneDrive - SPC/easifish/easifish_repo/OFP-FEMA-easifish/easi_funs.R')
@@ -507,6 +509,6 @@ flextable(tbl) |>
 
 ## References
 
--   Griffiths, S.P., Kesner-Reyes, K., Garilao, C., Duffy, L.M. and Román, M.H., 2019. Ecological Assessment of the Sustainable Impacts of Fisheries (EASI-Fish): a flexible vulnerability assessment approach to quantify the cumulative impacts of fishing in data-limited settings. *Marine Ecology Progress Series*, *625*, pp.89-113.
+- Griffiths, S.P., Kesner-Reyes, K., Garilao, C., Duffy, L.M. and Román, M.H., 2019. Ecological Assessment of the Sustainable Impacts of Fisheries (EASI-Fish): a flexible vulnerability assessment approach to quantify the cumulative impacts of fishing in data-limited settings. *Marine Ecology Progress Series*, *625*, pp.89-113.
 
--   Hill, N.J., Allain, V., Griffiths, S., Nicol, S., Potts, J., Phillip Jr, N.B. and Rigby, C.L. (in prep). Assessing the vulnerability of elasmobranchs to western and central Pacific tuna fisheries using an improved ecological risk assessment method. *Fisheries Research.*
+- Hill, N.J., Allain, V., Griffiths, S., Nicol, S., Potts, J., Phillip Jr, N.B. and Rigby, C.L. (in prep). Assessing the vulnerability of elasmobranchs to western and central Pacific tuna fisheries using an improved ecological risk assessment method. *Fisheries Research.*
